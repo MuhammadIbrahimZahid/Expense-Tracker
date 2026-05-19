@@ -1,0 +1,9 @@
+# Ignore sensitive configs
+db.live.php
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore vendor/cache (if added later)
+vendor/
